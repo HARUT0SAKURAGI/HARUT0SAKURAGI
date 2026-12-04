@@ -3,8 +3,7 @@
 
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F77D24&width=435&lines=%E1%B4%8D%CA%8F+%E1%B4%8D%E1%B4%8F%E1%B4%8F%C9%B4+%E1%B4%8D%CA%8F+%E1%B4%8D%E1%B4%80%C9%B4+" alt="Typing SVG" /></a>
-
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F77C22&width=435&lines=my+moon..+my+moon+my+man" alt="Typing SVG" /></a>
 
 <p align="center">
 <img width="735" height="722" alt="Naruto💞__fliter--red-sunset-with-purple__channel--red__mode--normal" src="https://github.com/user-attachments/assets/ea9fdfba-17b7-49da-a0f4-ccb591d9f646" />
