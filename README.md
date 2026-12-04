@@ -3,8 +3,7 @@
 
 
 <p align="center">
-<img width="736" height="736" alt="651966483573346236__fliter--red-sunset-with-purple__channel--red__mode--normal" src="https://github.com/user-attachments/assets/dc959363-24ec-4161-a668-e91c2914baac" />
-
+<img width="735" height="722" alt="Naruto💞__fliter--red-sunset-with-purple__channel--red__mode--normal" src="https://github.com/user-attachments/assets/ea9fdfba-17b7-49da-a0f4-ccb591d9f646" />
 
   
 <div align="center">
